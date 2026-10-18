@@ -87,7 +87,7 @@ defmodule LoggerLogfmt.MixProject do
   defp package do
     [
       name: "logger_logfmt",
-      licenses: ["MIT"],
+      licenses: ["Apache-2.0"],
       links: %{
         "GitHub" => @source_url,
         "Docs (main)" => @pages_url
